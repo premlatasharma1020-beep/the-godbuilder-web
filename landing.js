@@ -1,6 +1,6 @@
 (() => {
   const bucket = 'https://rnqhxeuxheahnddkglzq.supabase.co/storage/v1/object/public/app-releases';
-  const latestManifest = `${bucket}/latest.json`;
+  const latestManifest = `${bucket}/latest.json?v=${Date.now()}`;
 
   async function resolveLatestApk(manifestUrl = latestManifest, fetcher = fetch) {
     const response = await fetcher(manifestUrl, { cache: 'no-store' });
@@ -19,6 +19,9 @@
     let url;
     try { url = await resolver(); } catch { return; }
     for (const link of doc.querySelectorAll('[data-latest-apk]')) link.href = url;
+    const match = url.match(/\/the-god-builder-(\d+)\.apk$/);
+    const signerChanged = match !== null && Number(match[1]) >= 28;
+    for (const note of doc.querySelectorAll('[data-signing-migration]')) note.hidden = !signerChanged;
   }
 
   if (typeof document !== 'undefined') updateDownloadLinks();
