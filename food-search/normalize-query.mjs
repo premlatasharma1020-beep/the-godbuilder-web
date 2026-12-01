@@ -13,6 +13,7 @@ export function normalizeFoodSearchQuery(value) {
 
   // Normalize common Indian spellings to terms present in FoodData Central.
   query = query
+    .replace(/\bmilld\b/g, "milled")
     .replace(/\bmilled\s+(?=(?:aata|atta)\s+roti\b)/g, "")
     .replace(/\baata\b/g, "atta")
     .replace(/\bchapatti\b/g, "chapati");
