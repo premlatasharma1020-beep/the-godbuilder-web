@@ -83,6 +83,61 @@ const STARTER_FOODS = [
     ],
     terms: "banana kela",
   },
+  {
+    id: "starter:oats-dry", name: "Rolled oats (dry)", dataType: "Generic food estimate", source: "The GodBuilder starter foods · estimate",
+    caloriesPer100g: 389, proteinPer100g: 16.9, carbsPer100g: 66.3, fatPer100g: 6.9,
+    portions: [{ label: "1/2 cup", grams: 40 }, { label: "1 cup", grams: 80 }, { label: "100 g", grams: 100 }], terms: "oats oatmeal porridge daliya",
+  },
+  {
+    id: "starter:whole-milk", name: "Whole milk", dataType: "Generic food estimate", source: "The GodBuilder starter foods · estimate",
+    caloriesPer100g: 61, proteinPer100g: 3.2, carbsPer100g: 4.8, fatPer100g: 3.3,
+    portions: [{ label: "1 cup", grams: 244 }, { label: "1 glass", grams: 200 }, { label: "100 ml", grams: 100 }], terms: "milk doodh whole full cream",
+  },
+  {
+    id: "starter:plain-curd", name: "Plain whole-milk curd (dahi)", dataType: "Generic food estimate", source: "The GodBuilder starter foods · estimate",
+    caloriesPer100g: 61, proteinPer100g: 3.5, carbsPer100g: 4.7, fatPer100g: 3.3,
+    portions: [{ label: "1 small bowl", grams: 150 }, { label: "1 cup", grams: 245 }, { label: "100 g", grams: 100 }], terms: "curd dahi yogurt yoghurt plain",
+  },
+  {
+    id: "starter:cooked-lentils", name: "Cooked lentils (plain dal, no tadka)", dataType: "Generic recipe estimate", source: "The GodBuilder starter foods · estimate",
+    caloriesPer100g: 116, proteinPer100g: 9, carbsPer100g: 20.1, fatPer100g: 0.4,
+    portions: [{ label: "1 bowl", grams: 180 }, { label: "1 cup", grams: 198 }, { label: "100 g", grams: 100 }], terms: "dal daal lentil lentils cooked boiled",
+  },
+  {
+    id: "starter:paneer", name: "Paneer (full-fat, plain)", dataType: "Generic food estimate", source: "The GodBuilder starter foods · estimate",
+    caloriesPer100g: 265, proteinPer100g: 18.3, carbsPer100g: 1.2, fatPer100g: 20.8,
+    portions: [{ label: "1 piece (30 g)", grams: 30 }, { label: "100 g", grams: 100 }], terms: "paneer cottage cheese",
+  },
+  {
+    id: "starter:chicken-breast-cooked", name: "Chicken breast (cooked, skinless)", dataType: "Generic food estimate", source: "The GodBuilder starter foods · estimate",
+    caloriesPer100g: 165, proteinPer100g: 31, carbsPer100g: 0, fatPer100g: 3.6,
+    portions: [{ label: "1 small breast", grams: 120 }, { label: "100 g", grams: 100 }], terms: "chicken breast murgh cooked grilled",
+  },
+  {
+    id: "starter:tofu", name: "Firm tofu (plain)", dataType: "Generic food estimate", source: "The GodBuilder starter foods · estimate",
+    caloriesPer100g: 144, proteinPer100g: 17.3, carbsPer100g: 2.8, fatPer100g: 8.7,
+    portions: [{ label: "1/2 block", grams: 125 }, { label: "100 g", grams: 100 }], terms: "tofu bean curd soy",
+  },
+  {
+    id: "starter:boiled-potato", name: "Potato (boiled, plain)", dataType: "Generic food estimate", source: "The GodBuilder starter foods · estimate",
+    caloriesPer100g: 87, proteinPer100g: 1.9, carbsPer100g: 20.1, fatPer100g: 0.1,
+    portions: [{ label: "1 medium potato", grams: 173 }, { label: "1 small potato", grams: 138 }, { label: "100 g", grams: 100 }], terms: "potato aloo boiled",
+  },
+  {
+    id: "starter:almonds", name: "Almonds (raw)", dataType: "Generic food estimate", source: "The GodBuilder starter foods · estimate",
+    caloriesPer100g: 579, proteinPer100g: 21.2, carbsPer100g: 21.6, fatPer100g: 49.9,
+    portions: [{ label: "10 almonds", grams: 12 }, { label: "1 handful", grams: 28 }, { label: "100 g", grams: 100 }], terms: "almond almonds badam",
+  },
+  {
+    id: "starter:peanut-butter", name: "Peanut butter (smooth)", dataType: "Generic food estimate", source: "The GodBuilder starter foods · estimate",
+    caloriesPer100g: 588, proteinPer100g: 25.1, carbsPer100g: 20, fatPer100g: 50,
+    portions: [{ label: "1 tablespoon", grams: 16 }, { label: "2 tablespoons", grams: 32 }, { label: "100 g", grams: 100 }], terms: "peanut butter groundnut",
+  },
+  {
+    id: "starter:whole-wheat-bread", name: "Whole-wheat bread", dataType: "Generic food estimate", source: "The GodBuilder starter foods · estimate",
+    caloriesPer100g: 247, proteinPer100g: 13, carbsPer100g: 41, fatPer100g: 4.2,
+    portions: [{ label: "1 slice", grams: 28 }, { label: "2 slices", grams: 56 }, { label: "100 g", grams: 100 }], terms: "whole wheat bread atta toast",
+  },
 ];
 
 function normalizedTerms(value) {
