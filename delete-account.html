@@ -32,7 +32,7 @@
     <p class="deletion-note">You can request deletion from the web without reinstalling the Android app. Enter the account email and password, then type DELETE to confirm. This verifies your identity with Supabase Auth before the account and linked records are removed.</p>
     <section class="deletion-panel">
       <h2>Delete your account online</h2>
-      <form id="delete-account-form" class="deletion-form">
+      <form id="delete-account-form" class="deletion-form" method="post" hidden>
         <label>Email address<input name="email" type="email" autocomplete="username" required></label>
         <label>Password<input name="password" type="password" autocomplete="current-password" required></label>
         <label>Type DELETE to confirm<input name="confirmation" type="text" autocomplete="off" spellcheck="false" maxlength="6" required></label>
