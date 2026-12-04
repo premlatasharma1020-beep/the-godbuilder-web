@@ -1,6 +1,13 @@
 const form = document.querySelector('#delete-account-form');
 const status = document.querySelector('#deletion-status');
 
+if (window.self !== window.top) {
+  document.body.textContent = 'Open The GodBuilder account deletion page in its own browser tab to continue.';
+  throw new Error('The account deletion page cannot run in an embedded frame.');
+}
+
+form.hidden = false;
+
 function setStatus(message, isError = false) {
   status.textContent = message;
   status.dataset.state = isError ? 'error' : 'info';
