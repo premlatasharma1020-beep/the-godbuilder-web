@@ -2,6 +2,10 @@ import { searchStarterFoods } from './food-search/starter-foods.mjs';
 import { downloadFoodCatalog, downloadedFoodCatalogInfo, searchDownloadedFoodCatalog } from './food-search/fndds-catalog.mjs';
 
 const root = document.querySelector('#app');
+if (window.self !== window.top) {
+  root.textContent = 'Open The GodBuilder in its own browser tab to continue.';
+  throw new Error('The GodBuilder app cannot run in an embedded frame.');
+}
 const modal = document.querySelector('#modal');
 const config = window.APP_CONFIG || {};
 const blankGoals = { calories: 2000, proteinGrams: 150, carbsGrams: 250, fatGrams: 70, waterMl: 2500, setupComplete:false, goalType:'Maintain', maintenanceCalories:2000, age:30, heightCm:175, weightKg:70, calculationSex:'Male', activityLevel:1.375 };
