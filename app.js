@@ -384,3 +384,18 @@ setInterval(async()=>{
   }catch{}
   finally{clanNoticePollInFlight=false}
 },60_000);
+
+// Keep account state in sync across tabs sharing browser storage.
+function syncExternalSession(event){
+  if(event.key!=='gbWebSession'||event.storageArea!==localStorage||localStorage.getItem('gbWebSession')!==event.newValue)return;
+  let next=null;
+  try{next=event.newValue?JSON.parse(event.newValue):null}catch{}
+  if(next&&(!next.access_token||!next.user?.id))next=null;
+  if((next?.access_token||null)===(state.session?.access_token||null))return;
+  const previousId=state.session?.user?.id;
+  saveSession(next);
+  if(previousId===next?.user?.id){render();return}
+  render();
+  if(next)refreshData().catch(handleError);
+}
+window.addEventListener('storage',syncExternalSession);
